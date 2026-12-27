@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b33">
+<title>Aviator Raj Academy | DGCA Ground School</title>
+<style>
+:root{--navy:#071b33;--blue:#123b64;--sky:#4db6e8;--gold:#f4bd58;--ink:#142337;--muted:#64748b;--paper:#f4f7fb;--white:#fff;--line:#e3eaf2;--green:#13865c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(120deg,#06172b,#123b64 70%,#17618b);color:white;padding:22px max(5vw,20px) 54px;position:relative;overflow:hidden}
+header:after{content:"✈";position:absolute;right:7%;top:22px;font-size:clamp(70px,13vw,150px);opacity:.13;transform:rotate(-12deg)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1160px;margin:auto;position:relative;z-index:1}
+.brand{font-weight:850;letter-spacing:.07em;font-size:14px}.brand span{color:var(--gold)}
+nav a{color:#eaf4ff;text-decoration:none;font-size:13px;margin-left:18px}
+.hero{max-width:1160px;margin:48px auto 0;position:relative;z-index:1}
+.eyebrow{color:#a9dcf6;font-size:12px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.03;max-width:720px;margin:13px 0}
+.hero p{color:#d6e5f3;max-width:620px;line-height:1.7}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{border:0;border-radius:9px;padding:12px 17px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.primary{background:var(--gold);color:#17283a}.secondary{border:1px solid #8daac4;color:white;background:transparent}
+main{max-width:1160px;margin:-25px auto 60px;padding:0 20px;position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat,.panel,.course{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 5px 18px #0b25400a}
+.stat strong{display:block;font-size:24px;color:var(--blue)}.stat small{color:var(--muted)}
+.section{margin-top:36px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}
+h2{margin:0;color:var(--navy);font-size:24px}.sub{color:var(--muted);font-size:14px;margin:6px 0 0}
+.courses{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.course{padding:0;overflow:hidden}.course-top{padding:19px;background:linear-gradient(135deg,#e7f3fb,#f7faff);font-size:27px}
+.course-body{padding:16px}.course h3{font-size:16px;margin:0 0 7px}.course p{font-size:13px;color:var(--muted);min-height:38px;margin:0 0 13px;line-height:1.5}
+.small-btn{background:#eaf4fb;color:var(--blue);border:0;border-radius:7px;padding:9px 12px;font-weight:750;cursor:pointer}
+.content-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.lesson-list{display:grid;gap:9px;margin-top:14px}
+.lesson{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px;border:1px solid var(--line);border-radius:10px}
+.lesson strong{font-size:14px}.lesson small{display:block;color:var(--muted);margin-top:4px}
+.tag{font-size:11px;background:#eef5fa;color:#315b7c;padding:5px 8px;border-radius:20px;white-space:nowrap}
+.quiz-option{display:block;width:100%;text-align:left;padding:12px;margin:9px 0;border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer;color:var(--ink)}
+.quiz-option:hover{border-color:var(--sky);background:#f5fbff}.quiz-option:disabled{cursor:default}
+.feedback{font-size:14px;font-weight:700;margin-top:12px;min-height:22px}
+footer{background:var(--navy);color:#d6e5f3;padding:28px 20px;text-align:center;font-size:13px}
+.notice{font-size:12px;color:var(--muted);line-height:1.6;margin-top:12px}
+@media(max-width:850px){.courses{grid-template-columns:repeat(2,1fr)}.content-grid{grid-template-columns:1fr}}
+@media(max-width:520px){nav a{margin-left:8px;font-size:12px}.stats{grid-template-columns:1fr}.courses{grid-template-columns:1fr 1fr}.hero{margin-top:35px}.course p{min-height:55px}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand">✈ AVIATOR <span>RAJ</span> ACADEMY</div>
+    <div><a href="#courses">Courses</a><a href="#practice">Practice</a><a href="#about">About</a></div>
+  </nav>
+  <div class="hero">
+    <div class="eyebrow">DGCA Ground School • Learn with purpose</div>
+    <h1>Your journey to the cockpit starts here.</h1>
+    <p>Build strong aviation fundamentals with structured lessons, focused practice and exam-style questions. Learn one concept at a time. Fly with confidence.</p>
+    <div class="actions">
+      <a class="btn primary" href="#courses">Explore courses →</a>
+      <a class="btn secondary" href="#practice">Try a practice question</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="stats">
+    <div class="stat"><strong>4</strong><small>Core DGCA subjects</small></div>
+    <div class="stat"><strong>01</strong><small>Interactive demo quiz</small></div>
+    <div class="stat"><strong>100%</strong><small>Free starter version</small></div>
+  </div>
+
+  <section class="section" id="courses">
+    <div class="section-head"><div><h2>Explore your ground school</h2><p class="sub">Choose a subject to begin your learning path.</p></div></div>
+    <div class="courses">
+      <article class="course"><div class="course-top">🧭</div><div class="course-body"><h3>Air Navigation</h3><p>Earth, coordinates, charts, dead reckoning and radio navigation.</p><button class="small-btn" onclick="showSubject('Air Navigation')">View syllabus</button></div></article>
+      <article class="course"><div class="course-top">📘</div><div class="course-body"><h3>Air Regulations</h3><p>Rules of the Air, ICAO framework and operational regulations.</p><button class="small-btn" onclick="showSubject('Air Regulations')">View syllabus</button></div></article>
+      <article class="course"><div class="course-top">🌦️</div><div class="course-body"><h3>Meteorology</h3><p>Atmosphere, weather systems, clouds and aviation weather.</p><button class="small-btn" onclick="showSubject('Meteorology')">View syllabus</button></div></article>
+      <article class="course"><div class="course-top">⚙️</div><div class="course-body"><h3>Technical General</h3><p>Aircraft systems, engines, instruments and aerodynamics.</p><button class="small-btn" onclick="showSubject('Technical General')">View syllabus</button></div></article>
+    </div>
+  </section>
+
+  <section class="section content-grid">
+    <div class="panel">
+      <h2 id="lesson-title">Start with Air Navigation</h2>
+      <p class="sub" id="lesson-subtitle">A sample chapter roadmap. Select a subject above to preview its topics.</p>
+      <div class="lesson-list" id="lesson-list">
+        <div class="lesson"><div><strong>01 · Shape of the Earth</strong><small>Reference sphere, poles and equator</small></div><span class="tag">Foundation</span></div>
+        <div class="lesson"><div><strong>02 · Latitude and Longitude</strong><small>Geographical coordinates</small></div><span class="tag">Core concept</span></div>
+        <div class="lesson"><div><strong>03 · Convergence</strong><small>Meridians and convergence angle</small></div><span class="tag">Practice</span></div>
+        <div class="lesson"><div><strong>04 · Great Circles and Rhumb Lines</strong><small>Routes and chart concepts</small></div><span class="tag">Coming soon</span></div>
+      </div>
+      <p class="notice">Starter content only. Full lessons, diagrams and verified DGCA syllabus mapping will be added as the academy develops.</p>
+    </div>
+    <div class="panel" id="practice">
+      <h2>Quick knowledge check</h2>
+      <p class="sub">Sample aviation fundamentals question.</p>
+      <p><strong>Which imaginary line divides Earth into the Northern and Southern Hemispheres?</strong></p>
+      <div id="options">
+        <button class="quiz-option" onclick="answer(this,false)">A. Prime Meridian</button>
+        <button class="quiz-option" onclick="answer(this,true)">B. Equator</button>
+        <button class="quiz-option" onclick="answer(this,false)">C. Tropic of Cancer</button>
+        <button class="quiz-option" onclick="answer(this,false)">D. International Date Line</button>
+      </div>
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+      <button class="small-btn" onclick="resetQuiz()">Try again</button>
+      <p class="notice">This is an original practice question, not an official DGCA examination question.</p>
+    </div>
+  </section>
+
+  <section class="section panel" id="about">
+    <h2>Learn. Practise. Prepare. Fly.</h2>
+    <p class="sub">Aviator Raj Academy is an independent learning project for aspiring pilots. Our aim is to make aviation concepts clear, structured and accessible.</p>
+    <p class="notice"><strong>Important:</strong> This is an independent educational resource, not affiliated with DGCA or ICAO. Always verify regulations, examination requirements and operational information against current official publications. No question on this demo page should be treated as an official or guaranteed exam question.</p>
+  </section>
+</main>
+<footer>© 2026 Aviator Raj Academy · Independent aviation education project</footer>
+<script>
+const syllabi={
+"Air Navigation":[["01 · Shape of the Earth","Reference sphere, poles and equator"],["02 · Latitude and Longitude","Geographical coordinates"],["03 · Convergence","Meridians and convergence angle"],["04 · Great Circles and Rhumb Lines","Routes and chart concepts"],["05 · Time and Distance","Time, speed and distance calculations"]],
+"Air Regulations":[["01 · Introduction to Air Law","Regulatory framework and terminology"],["02 · Rules of the Air","Right of way and aircraft operation"],["03 · Flight Rules","VFR, IFR and flight plans"],["04 · Aerodrome Signals","Visual signals and markings"],["05 · Documents and Licences","Applicable pilot documentation"]],
+"Meteorology":[["01 · The Atmosphere","Composition and vertical structure"],["02 · Temperature and Pressure","Basic atmospheric properties"],["03 · Wind","Pressure gradient and Coriolis effect"],["04 · Clouds and Precipitation","Cloud types and associated weather"],["05 · Aviation Weather Reports","METAR and TAF fundamentals"]],
+"Technical General":[["01 · Principles of Flight","Lift, drag, thrust and weight"],["02 · Aerodynamics","Aerofoils and stability"],["03 · Aircraft Engines","Piston and turbine fundamentals"],["04 · Flight Instruments","Pitot-static and gyroscopic instruments"],["05 · Aircraft Systems","Hydraulic, electrical and fuel systems"]]
+};
+function showSubject(name){
+ document.getElementById('lesson-title').textContent=name;
+ document.getElementById('lesson-subtitle').textContent='Sample topic roadmap for '+name+'.';
+ document.getElementById('lesson-list').innerHTML=syllabi[name].map((x,i)=>`<div class="lesson"><div><strong>${x[0]}</strong><small>${x[1]}</small></div><span class="tag">${i===0?'Start here':'Topic'}</span></div>`).join('');
+}
+function answer(btn,correct){
+ const buttons=[...document.querySelectorAll('.quiz-option')];
+ buttons.forEach(b=>b.disabled=true);
+ const f=document.getElementById('feedback');
+ if(correct){f.textContent='Correct! The Equator is at 0° latitude.';f.style.color='#13865c';}
+ else{f.textContent='Not quite. The correct answer is the Equator (0° latitude).';f.style.color='#b45309';}
+}
+function resetQuiz(){
+ document.querySelectorAll('.quiz-option').forEach(b=>b.disabled=false);
+ document.getElementById('feedback').textContent='';
+}
+</script>
+</body>
+</html>
